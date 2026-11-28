@@ -15,6 +15,12 @@ CSAT puanı 1 veya 2 olan müşterilerin yaklaşık %25'i ayrılmış. Puanı 3 
 
 Bu iki durumdan en az birini yaşayan müşterileri "riskli" olarak grupladığımda, bu grubun tüm müşterilerin %23'ü olduğunu ama kaybedilen müşterilerin %56'sını oluşturduğunu gördüm. İki durumu birden yaşayanlarda kayıp oranı %37.
 
+## Dashboard
+
+Bulguları Excel'de PivotTable ve grafiklerle tek sayfalık bir dashboard'a dönüştürdüm. Dosya: `musteri_kaybi_dashboard.xlsx`
+
+![Dashboard](Dashboard.png)
+
 ## Öneri
 
 Faturalama tarafındaki sorun çözülür ve 2+ ödeme hatası yaşayan müşterilerin kayıp oranı normal seviyeye inerse, yaklaşık 148 müşteri kaybedilmemiş olur. Bu da toplam kaybın %14,5'i demek. Bunun için not defterinde PUKÖ döngüsüne göre adım adım bir iyileştirme planı hazırladım.
@@ -31,5 +37,5 @@ Bu yüzden NPS ve anket sütunlarını sonuçlara dayanak olarak kullanmadım.
 
 ## Kullandıklarım
 
-Python (pandas, matplotlib, seaborn), Google Colab
+Python (pandas, matplotlib, seaborn), Google Colab, Excel (PivotTable, PivotChart)
 
